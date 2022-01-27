@@ -8,7 +8,7 @@ The `CommandPreprocessor` object is passed to the preprocessor, and is used to d
 1. Add the export to our code. We'll get on to passing options a bit later.
 ```ts
 export const preprocessorOptions = new CommandPreprocessor({
-
+    // A little empty here, isn't it?
 })
 ```  
 ### Preprocessor options
