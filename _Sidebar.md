@@ -1,4 +1,5 @@
 # Slash Command Framework
+Click on the below hyperlinks to visit it's page.
 ## Home
 * [Landing Page][home]  
 
