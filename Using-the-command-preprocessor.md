@@ -11,7 +11,7 @@ export const preprocessorOptions = new CommandPreprocessor({
     // A little empty here, isn't it?
 })
 ```  
-### Preprocessor options
+## Preprocessor options
 There are plenty of preprocessor options available at your disposals. Here is a brief list of them:  
   
 `cooldown` - The amount of time before you can run the command again (cooldown).  
